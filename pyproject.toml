@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "devinvest"
+version = "1.0.0"
+description = "CLI financeiro de terminal para Ibovespa, ações B3, Dólar e Bolsa Americana"
+requires-python = ">=3.10"
+
+[project.scripts]
+devinvest = "devinvest.__main__:main"
